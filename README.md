@@ -1,16 +1,13 @@
-## Hi there 👋
+### Ernie Hobbs
 
-<!--
-**wmehobbs/wmehobbs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder and CEO of Genstrata, maker of GauntletScore and Apograph. Thirty years in life sciences commercialization.
 
-Here are some ideas to get you started:
+**GauntletScore** checks every claim in a document against its sources and shows which ones hold up: [gauntletscore.com](https://www.gauntletscore.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Apograph** drafts the note in your voice and checks the facts: [apograph.ai](https://apograph.ai)
+
+**Paper:** [GauntletScore: Auditable Fact-Checking That Matches the Best Published Checkers on LLM-AggreFact](https://arxiv.org/abs/2611.22027). Predictions and scoring script are on [Hugging Face](https://huggingface.co/datasets/Gauntletscore/llm-aggrefact-predictions).
+
+**Writing:** [It Looked Right](https://itlookedright.substack.com), on what holds up when you go back to the source.
+
+[X](https://x.com/gauntletscore) · [LinkedIn](https://www.linkedin.com/in/wmehobbs/) · [Hugging Face](https://huggingface.co/genstrataeh) · [Genstrata on GitHub](https://github.com/Genstrata)
